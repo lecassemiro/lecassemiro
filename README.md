@@ -70,3 +70,14 @@ Tenho interesse em desenvolvimento de software, arquitetura de aplicações, int
 ---
 
 > "A tecnologia é construída por quem nunca para de aprender."
+
+
+## 🌟 Projeto em Destaque
+
+### 🏠 UniLar
+
+Plataforma web desenvolvida com React, Vite e Tailwind CSS com foco em experiência do usuário e interface moderna.
+
+**Tecnologias:** React • Vite • JavaScript • Tailwind CSS
+
+🔗 Repositório: https://github.com/lecassemiro/UniLar
